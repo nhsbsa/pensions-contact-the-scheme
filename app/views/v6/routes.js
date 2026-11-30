@@ -833,26 +833,26 @@ router.post('/bereavement-journey/informant/find-informant-address', function (r
 });
 
 // Bereavement journey - informant address
-router.post('/bereavement-journey/informant/informant-uk-address', function (req, res) {
+router.post('/bereavement-journey/informant/informant-manual-address', function (req, res) {
     var addressLine1 = req.session.data['address-line-1'];
     var townOrCity = req.session.data['address-town'];
 
     if (addressLine1 && townOrCity) {
         res.redirect('/v5/acting-for-member/bereavement-journey/informant/informant-check-your-answers');
     } else {
-        res.redirect('/v5/acting-for-member/bereavement-journey/informant/informant-uk-address');
+        res.redirect('/v5/acting-for-member/bereavement-journey/informant/informant-manual-address');
     }
 });
 
 // Bereavement journey - informant address international
-router.post('/bereavement-journey/informant/informant-international-address', function (req, res) {
+router.post('/bereavement-journey/informant/informant-manual-address', function (req, res) {
     var addressLine1 = req.session.data['address-line-1'];
     var townOrCity = req.session.data['address-town'];
 
     if (addressLine1 && townOrCity) {
         res.redirect('/v5/acting-for-member/bereavement-journey/informant/informant-check-your-answers');
     } else {
-        res.redirect('/v5/acting-for-member/bereavement-journey/informant/informant-international-address');
+        res.redirect('/v5/acting-for-member/bereavement-journey/informant/informant-manual-address');
     }
 });
 
@@ -995,12 +995,12 @@ router.post('/bereavement-journey/member/lookup-member-address', function (req, 
 });
 
 // Bereavement journey - member address manual-uk
-router.post('/bereavement-journey/member/member-uk-address', function (req, res) {
+router.post('/bereavement-journey/member/member-manual-address', function (req, res) {
     res.redirect('/v5/acting-for-member/bereavement-journey/member/member-check-your-answers');
 });
 
 // Bereavement journey - member address manual-international
-router.post('/bereavement-journey/member/member-international-address', function (req, res) {
+router.post('/bereavement-journey/member/member-manual-address', function (req, res) {
     res.redirect('/v5/acting-for-member/bereavement-journey/member/member-check-your-answers');
 });
 
@@ -1145,26 +1145,26 @@ router.post('/bereavement-journey/dependant/lookup-dependant-address', function 
 });
 
 // Bereavement journey - dependant address manual
-router.post('/bereavement-journey/dependant/dependant-uk-address', function (req, res) {
+router.post('/bereavement-journey/dependant/dependant-manual-address', function (req, res) {
     var addressLine1 = req.session.data['address-line-1'];
     var townOrCity = req.session.data['address-town'];
 
     if (addressLine1 && townOrCity) {
         res.redirect('/v5/acting-for-member/bereavement-journey/dependant/dependant-check-your-answers');
     } else {
-        res.redirect('/v5/acting-for-member/bereavement-journey/dependant/dependant-uk-address');
+        res.redirect('/v5/acting-for-member/bereavement-journey/dependant/dependant-manual-address');
     }
 });
 
 // Bereavement journey - dependant address manual international
-router.post('/bereavement-journey/dependant/dependant-international-address', function (req, res) {
+router.post('/bereavement-journey/dependant/dependant-manual-address', function (req, res) {
     var addressLine1 = req.session.data['address-line-1'];
     var townOrCity = req.session.data['address-town'];
 
     if (addressLine1 && townOrCity) {
         res.redirect('/v5/acting-for-member/bereavement-journey/dependant/dependant-check-your-answers');
     } else {
-        res.redirect('/v5/acting-for-member/bereavement-journey/dependant/dependant-international-address');
+        res.redirect('/v5/acting-for-member/bereavement-journey/dependant/dependant-manual-address');
     }
 });
 
@@ -1405,26 +1405,26 @@ router.post('/bereavement-journey/estate/lookup-estate-address', function (req, 
 
 
 // Bereavement journey - estate address UK manual
-router.post('/bereavement-journey/estate/estate-uk-address', function (req, res) {
+router.post('/bereavement-journey/estate/estate-manual-address', function (req, res) {
     var addressLine1 = req.session.data['address-line-1'];
     var townOrCity = req.session.data['address-town'];
 
     if (addressLine1 && townOrCity) {
         res.redirect('/v5/acting-for-member/bereavement-journey/estate/estate-check-your-answers');
     } else {
-        res.redirect('/v5/acting-for-member/bereavement-journey/estate/estate-uk-address');
+        res.redirect('/v5/acting-for-member/bereavement-journey/estate/estate-manual-address');
     }
 });
 
 // Bereavement journey - estate address manual international
-router.post('/bereavement-journey/estate/estate-international-address', function (req, res) {
+router.post('/bereavement-journey/estate/estate-manual-address', function (req, res) {
     var addressLine1 = req.session.data['address-line-1'];
     var townOrCity = req.session.data['address-town'];
 
     if (addressLine1 && townOrCity) {
         res.redirect('/v5/acting-for-member/bereavement-journey/estate/estate-check-your-answers');
     } else {
-        res.redirect('/v5/acting-for-member/bereavement-journey/estate/estate-international-address');
+        res.redirect('/v5/acting-for-member/bereavement-journey/estate/estate-manual-address');
     }
 });
 

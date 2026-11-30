@@ -1,5 +1,5 @@
 {% extends 'layout.html' %}
-{% set pageTitle = "What is their address?"%}
+{% set pageTitle = "What is your address?"%}
 
 {% block pageTitle %}
 {{pageTitle}} - {{serviceName}}
@@ -16,8 +16,8 @@
   <div class="nhsuk-grid-row">
     <div class="nhsuk-grid-column-two-thirds">
 
-      <span class="nhsuk-caption-l nhsuk-caption--bottom">Dependant details</span>
-      <form action="../dependant/dependant-uk-address" method="post">
+      <span class="nhsuk-caption-l nhsuk-caption--bottom">Your details</span>
+      <form action="../informant/informant-manual-address" method="post">
 
         {% call fieldset({
           legend: {
@@ -75,23 +75,21 @@
             "name": "address-country"
           }) }}
 
-          {{ input({
+           {{ input({
             label: {
-              "text": "Postcode"
+              "text": "Postal or zip code (optional)"
             },
             "classes": "nhsuk-input--width-10",
             "id": "address-postcode",
             "name": "address-postcode",
             "autocomplete": "postal-code"
           }) }}
-
         
         
         {% endcall %}
 
         {{ button({
-          text: "Continue",
-          href: "dependant-check-your-answers"
+          text: "Continue"
         }) }}
 
       </form>
