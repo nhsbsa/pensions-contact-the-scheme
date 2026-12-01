@@ -995,7 +995,7 @@ router.post('/bereavement-journey/member/lookup-member-address', function (req, 
 });
 
 // Bereavement journey - member address manual-uk
-router.post('/bereavement-journey/member/member-manual-address', function (req, res) {
+router.post('/bereavement-journey/member/members-manual-address', function (req, res) {
     res.redirect('/v5/acting-for-member/bereavement-journey/member/member-check-your-answers');
 });
 
@@ -1680,7 +1680,7 @@ router.post('/member/no-address-found', function (req, res) {
 
 // THIRD PARTY- member - Enter members address manual
 
-router.post('/member/member-manual-address', function (req, res) {
+router.post('/member/members-manual-address', function (req, res) {
 
     var addressLine1 = req.session.data['address-line-1'];
     var townOrCity = req.session.data['address-town'];
@@ -1696,7 +1696,7 @@ router.post('/member/member-manual-address', function (req, res) {
 
 // THIRD PARTY- member - Enter members address manual international
 
-router.post('/member/member-manual-address', function (req, res) {
+router.post('/member/members-manual-address', function (req, res) {
 
     var addressLine1 = req.session.data['address-line-1'];
     var townOrCity = req.session.data['address-town'];
