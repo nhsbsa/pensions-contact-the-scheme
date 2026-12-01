@@ -1,5 +1,5 @@
 {% extends 'layout.html' %}
-{% set pageTitle = "What is their full name?"%}
+{% set pageTitle = "What is their name?"%}
 
 {% block pageTitle %}
 {{pageTitle}} - {{serviceName}}
@@ -32,10 +32,22 @@
             {{ input({
           
               label: {
-                "text": 'Full name'
+                "text": 'First name'
               },
-              "id": "child-Name",
-              "name": "child-Name",
+              "id": "child-firstName",
+              "name": "child-firstName",
+              autocomplete: "given-name",
+              spellcheck: false,
+              "classes": "nhsuk-input--width-20"
+            }) }}
+
+            {{ input({
+          
+              label: {
+                "text": 'Last name'
+              },
+              "id": "child-lastName",
+              "name": "child-lastName",
               autocomplete: "given-name",
               spellcheck: false,
               "classes": "nhsuk-input--width-20"

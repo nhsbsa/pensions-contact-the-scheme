@@ -16,7 +16,7 @@
     <div class="nhsuk-grid-column-two-thirds">
 
       <span class="nhsuk-caption-l nhsuk-caption--bottom">Dependant details</span>
-      <form action="/v5/acting-for-member/bereavement-journey/dependant/lookup-dependant-address" method="post" novalidate>
+      <form action="/v6/acting-for-member/bereavement-journey/dependant/lookup-dependant-address" method="post" novalidate>
         
         {% call fieldset({
           legend: {
@@ -43,9 +43,7 @@
 
        
                 <div class="nhsuk-form-group">
-          <p>If your postcode cannot be found, <a href="../dependant/dependant-manual-address">enter your address manually.</a>
-        
-          If your address is outside the UK, <a href="../dependant/dependant-manual-address">enter an international address.</a></p>
+          <p>If they have an international address or their postcode cannot be found, <a href="../dependant/dependant-manual-address">enter their address manually.</a></p>
         </div>
 
         {{ button({
