@@ -1680,7 +1680,7 @@ router.post('/member/no-address-found', function (req, res) {
 
 // THIRD PARTY- member - Enter members address manual
 
-router.post('/member/members-address-manual-uk', function (req, res) {
+router.post('/member/member-manual-address', function (req, res) {
 
     var addressLine1 = req.session.data['address-line-1'];
     var townOrCity = req.session.data['address-town'];
@@ -1696,7 +1696,7 @@ router.post('/member/members-address-manual-uk', function (req, res) {
 
 // THIRD PARTY- member - Enter members address manual international
 
-router.post('/member/members-address-manual-international', function (req, res) {
+router.post('/member/member-manual-address', function (req, res) {
 
     var addressLine1 = req.session.data['address-line-1'];
     var townOrCity = req.session.data['address-town'];
