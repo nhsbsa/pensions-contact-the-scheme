@@ -539,7 +539,7 @@ router.post('/find-your-address', function (req, res) {
 
 })
 
-// MEMBER - Enter your address
+// MEMBER - Enter your address UK (DESIGN PARKED - reverted back to one manual address page)
 
 router.post('/enter-your-address-uk', function (req, res) {
 
@@ -555,9 +555,25 @@ router.post('/enter-your-address-uk', function (req, res) {
 
 })
 
-// MEMBER - Enter your address international
+// MEMBER - Enter your address international (DESIGN PARKED - reverted back to one manual address page)
 
 router.post('/enter-your-address-international', function (req, res) {
+
+    var addressLine1 = req.session.data['address-line-1'];
+    var townOrCity = req.session.data['address-town'];
+    var postcodeManual = req.session.data['address-postcode'];
+
+    if (addressLine1 && townOrCity && postcodeManual) {
+        res.redirect('enter-your-email');
+    } else {
+        res.redirect('enter-your-address');
+    }
+
+})
+
+// MEMBER - Enter your address 
+
+router.post('/enter-your-address', function (req, res) {
 
     var addressLine1 = req.session.data['address-line-1'];
     var townOrCity = req.session.data['address-town'];
