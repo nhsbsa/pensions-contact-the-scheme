@@ -60,7 +60,7 @@ router.post('/select-nhs-pension-portal-general/', (req, res) => {
     } else if (mnpGeneral == 'Requesting a form') {
         res.redirect('membership-number')
 
-    } else if (mnpGeneral == 'Bereavement or ill health') {
+    } else if (mnpGeneral == 'Ill health') {
         res.redirect('membership-number')
 
     } else if (mnpGeneral == 'Update my details') {
@@ -158,9 +158,9 @@ router.post('/member/mccloud/received-statement', (req, res) => {
     var receivedRss = req.session.data['received-rss'];
 
     if (receivedRss == "yes") {
-      res.redirect('/v5/member/mccloud/get-help-with-RSS')
+      res.redirect('/v6/member/mccloud/get-help-with-RSS')
     } else {
-        res.redirect('/v5/member/mccloud/not-received-statement')
+        res.redirect('/v6/member/mccloud/not-received-statement')
     }
   });
 
@@ -170,21 +170,21 @@ router.post('/member/mccloud/get-help-with-RSS', (req, res) => {
     var receivedLetter = req.session.data['received-the-letter'];
 
     if (receivedLetter == "understanding-letter") {
-      res.redirect('/v5/member/mccloud/understand-RSS')
+      res.redirect('/v6/member/mccloud/understand-RSS')
     } else if (receivedLetter == "why-received") {
-        res.redirect('/v5/member/mccloud/why-I-received-RSS')
+        res.redirect('/v6/member/mccloud/why-I-received-RSS')
     } else if (receivedLetter == "letting-pensions-know") {
-        res.redirect('/v5/member/mccloud/tell-nhs-pensions-choice')
+        res.redirect('/v6/member/mccloud/tell-nhs-pensions-choice')
     } else if (receivedLetter == "no-contact") {
-        res.redirect('/v5/member/mccloud/was-my-decision-form-received')
+        res.redirect('/v6/member/mccloud/was-my-decision-form-received')
     } else if (receivedLetter == "incorrect-information") {
-        res.redirect('/v5/member/mccloud/incorrect-details-on-RSS')
+        res.redirect('/v6/member/mccloud/incorrect-details-on-RSS')
     } else if (receivedLetter == "when-choice") {
-        res.redirect('/v5/member/mccloud/deadline-for-making-choice')
+        res.redirect('/v6/member/mccloud/deadline-for-making-choice')
     } else if (receivedLetter == "something-else") {
-        res.redirect('/v5/member/membership-number')
+        res.redirect('/v6/member/membership-number')
     } else {
-        res.redirect('/v5/member/mccloud/not-received-rss')
+        res.redirect('/v6/member/mccloud/not-received-rss')
     }
   });
 
@@ -194,9 +194,9 @@ router.post('/member/mccloud/not-received-statement', (req, res) => {
     var helpNeeded = req.session.data['needingHelp'];
 
     if (helpNeeded == "yes") {
-      res.redirect('/v5/member/membership-number')
+      res.redirect('/v6/member/membership-number')
     } else {
-        res.redirect('/v5/member/mccloud/query-solved')
+        res.redirect('/v6/member/mccloud/query-solved')
     }
   });
 
@@ -206,9 +206,9 @@ router.post('/member/mccloud/affected-by-mccloud', (req, res) => {
     var notReceived = req.session.data['needHelp'];
 
     if (notReceived == "yes") {
-      res.redirect('/v5/member/membership-number')
+      res.redirect('/v6/member/membership-number')
     } else {
-        res.redirect('/v5/member/mccloud/query-solved')
+        res.redirect('/v6/member/mccloud/query-solved')
     }
   });
 
@@ -218,9 +218,9 @@ router.post('/member/mccloud/not-affected-by-mccloud', (req, res) => {
     var notReceived = req.session.data['needsHelp'];
 
     if (notReceived == "yes") {
-      res.redirect('/v5/member/membership-number')
+      res.redirect('/v6/member/membership-number')
     } else {
-        res.redirect('/v5/member/mccloud/query-solved')
+        res.redirect('/v6/member/mccloud/query-solved')
     }
   });
 
@@ -230,9 +230,9 @@ router.post('/member/mccloud/understand-RSS', (req, res) => {
     var understandingChoice = req.session.data['stillHelp'];
 
     if (understandingChoice == "yes") {
-      res.redirect('/v5/member/membership-number')
+      res.redirect('/v6/member/membership-number')
     } else {
-        res.redirect('/v5/member/mccloud/query-solved')
+        res.redirect('/v6/member/mccloud/query-solved')
     }
   });
 
@@ -242,9 +242,9 @@ router.post('/member/mccloud/why-I-received-RSS', (req, res) => {
     var letterSent = req.session.data['why-letter-sent'];
 
     if (letterSent == "yes") {
-      res.redirect('/v5/member/membership-number')
+      res.redirect('/v6/member/membership-number')
     } else {
-        res.redirect('/v5/member/mccloud/query-solved')
+        res.redirect('/v6/member/mccloud/query-solved')
     }
   });
 
@@ -254,9 +254,9 @@ router.post('/member/mccloud/letting-nhs-pensions-know', (req, res) => {
     var lettingKnow = req.session.data['let-nhs-pensions-know'];
 
     if (lettingKnow == "yes") {
-      res.redirect('/v5/member/membership-number')
+      res.redirect('/v6/member/membership-number')
     } else {
-        res.redirect('/v5/member/mccloud/query-solved')
+        res.redirect('/v6/member/mccloud/query-solved')
     }
   });
 
@@ -266,9 +266,9 @@ router.post('/member/mccloud/days-since-last-contact', (req, res) => {
     var lastNotified = req.session.data['lastContact'];
 
     if (lastNotified == "over60") {
-      res.redirect('/v5/member/membership-number')
+      res.redirect('/v6/member/membership-number')
     } else {
-        res.redirect('/v5/member/mccloud/less-than-60-days')
+        res.redirect('/v6/member/mccloud/less-than-60-days')
     }
   });
 
