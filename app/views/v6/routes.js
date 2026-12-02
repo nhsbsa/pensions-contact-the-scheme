@@ -996,7 +996,7 @@ router.post('/bereavement-journey/member/lookup-member-address', function (req, 
                     });
 
                     req.session.data['addresses'] = titleCaseAddresses;
-                    res.redirect('/v6/acting-for-member/bereavement-journey/member/member-select-your-address');
+                    res.redirect('/v6/acting-for-member/bereavement-journey/member/member-select-their-address');
                 })
                 .catch(error => {
                     console.log(error);
@@ -1021,13 +1021,13 @@ router.post('/bereavement-journey/member/member-manual-address', function (req, 
 });
 
 // Bereavement journey - member select address
-router.post('/bereavement-journey/member/member-select-your-address', function (req, res) {
+router.post('/bereavement-journey/member/member-select-their-address', function (req, res) {
     var address = req.session.data['address'];
 
     if (address) {
         res.redirect('/v6/acting-for-member/bereavement-journey/member/member-check-your-answers');
     } else {
-        res.redirect('/v6/acting-for-member/bereavement-journey/member/member-select-your-address');
+        res.redirect('/v6/acting-for-member/bereavement-journey/member/member-select-their-address');
     }
 });
 
