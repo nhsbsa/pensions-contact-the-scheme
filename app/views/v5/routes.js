@@ -1049,7 +1049,7 @@ router.post('/bereavement-journey/dependant/lookup-dependant-address', function 
                 })
                 .catch(error => {
                     console.log(error);
-                    res.redirect('/v5/acting-for-member/bereavement-journey/dependant/dependant-no-address-found');
+                    res.redirect('/v5/acting-for-member/bereavement-journey/dependant/no-dependant-address-found');
                 });
         } else {
             res.redirect('/v5/acting-for-member/bereavement-journey/dependant/lookup-dependant-address');
