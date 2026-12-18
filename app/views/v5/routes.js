@@ -1012,7 +1012,7 @@ router.post('/bereavement-journey/dependant/dependant-phone-number', (req, res) 
     if (phoneChoice === 'No' || (phoneChoice === 'Yes' && phoneNumber)) {
         res.redirect('/v5/acting-for-member/bereavement-journey/dependant/lookup-dependant-address');
     } else {
-        res.redirect('/v5/acting-for-member/bereavement-journey/dependant/dependant-phone-number');
+        res.redirect('/v5/acting-for-member/bereavement-journey/dependant/dependant-phone-address');
     }
 });
 
