@@ -1150,7 +1150,7 @@ router.post('/bereavement-journey/dependant/lookup-dependant-address', function 
                 })
                 .catch(error => {
                     console.log(error);
-                    res.redirect('/v6/acting-for-member/bereavement-journey/dependant/dependant-no-address-found');
+                    res.redirect('/v6/acting-for-member/bereavement-journey/dependant/no-dependant-address-found');
                 });
         } else {
             res.redirect('/v6/acting-for-member/bereavement-journey/dependant/lookup-dependant-address');
